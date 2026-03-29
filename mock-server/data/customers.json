@@ -1,0 +1,222 @@
+[
+    {
+        "customer_id": "C001",
+        "first_name": "Alice",
+        "last_name": "A.",
+        "email": "a1@example.com",
+        "phone": "555-0001",
+        "address": "1 Ave",
+        "date_of_birth": "1980-01-01",
+        "account_balance": 100.0,
+        "created_at": "2023-01-01T00:00:00"
+    },
+    {
+        "customer_id": "C002",
+        "first_name": "Bob",
+        "last_name": "B.",
+        "email": "b2@example.com",
+        "phone": "555-0002",
+        "address": "2 Ave",
+        "date_of_birth": "1981-02-02",
+        "account_balance": 200.0,
+        "created_at": "2023-01-02T00:00:00"
+    },
+    {
+        "customer_id": "C003",
+        "first_name": "Charlie",
+        "last_name": "C.",
+        "email": "c3@example.com",
+        "phone": "555-0003",
+        "address": "3 Ave",
+        "date_of_birth": "1982-03-03",
+        "account_balance": 300.0,
+        "created_at": "2023-01-03T00:00:00"
+    },
+    {
+        "customer_id": "C004",
+        "first_name": "Diana",
+        "last_name": "D.",
+        "email": "d4@example.com",
+        "phone": "555-0004",
+        "address": "4 Ave",
+        "date_of_birth": "1983-04-04",
+        "account_balance": 400.0,
+        "created_at": "2023-01-04T00:00:00"
+    },
+    {
+        "customer_id": "C005",
+        "first_name": "Eve",
+        "last_name": "E.",
+        "email": "e5@example.com",
+        "phone": "555-0005",
+        "address": "5 Ave",
+        "date_of_birth": "1984-05-05",
+        "account_balance": 500.0,
+        "created_at": "2023-01-05T00:00:00"
+    },
+    {
+        "customer_id": "C006",
+        "first_name": "Frank",
+        "last_name": "F.",
+        "email": "f6@example.com",
+        "phone": "555-0006",
+        "address": "6 Ave",
+        "date_of_birth": "1985-06-06",
+        "account_balance": 600.0,
+        "created_at": "2023-01-06T00:00:00"
+    },
+    {
+        "customer_id": "C007",
+        "first_name": "Grace",
+        "last_name": "G.",
+        "email": "g7@example.com",
+        "phone": "555-0007",
+        "address": "7 Ave",
+        "date_of_birth": "1986-07-07",
+        "account_balance": 700.0,
+        "created_at": "2023-01-07T00:00:00"
+    },
+    {
+        "customer_id": "C008",
+        "first_name": "Hank",
+        "last_name": "H.",
+        "email": "h8@example.com",
+        "phone": "555-0008",
+        "address": "8 Ave",
+        "date_of_birth": "1987-08-08",
+        "account_balance": 800.0,
+        "created_at": "2023-01-08T00:00:00"
+    },
+    {
+        "customer_id": "C009",
+        "first_name": "Ivy",
+        "last_name": "I.",
+        "email": "i9@example.com",
+        "phone": "555-0009",
+        "address": "9 Ave",
+        "date_of_birth": "1988-09-09",
+        "account_balance": 900.0,
+        "created_at": "2023-01-09T00:00:00"
+    },
+    {
+        "customer_id": "C010",
+        "first_name": "Jack",
+        "last_name": "J.",
+        "email": "j10@example.com",
+        "phone": "555-0010",
+        "address": "10 Ave",
+        "date_of_birth": "1989-10-10",
+        "account_balance": 1000.0,
+        "created_at": "2023-01-10T00:00:00"
+    },
+    {
+        "customer_id": "C011",
+        "first_name": "Kelly",
+        "last_name": "K.",
+        "email": "k11@example.com",
+        "phone": "555-0011",
+        "address": "11 Ave",
+        "date_of_birth": "1990-11-11",
+        "account_balance": 1100.0,
+        "created_at": "2023-01-11T00:00:00"
+    },
+    {
+        "customer_id": "C012",
+        "first_name": "Liam",
+        "last_name": "L.",
+        "email": "l12@example.com",
+        "phone": "555-0012",
+        "address": "12 Ave",
+        "date_of_birth": "1991-12-12",
+        "account_balance": 1200.0,
+        "created_at": "2023-01-12T00:00:00"
+    },
+    {
+        "customer_id": "C013",
+        "first_name": "Mona",
+        "last_name": "M.",
+        "email": "m13@example.com",
+        "phone": "555-0013",
+        "address": "13 Ave",
+        "date_of_birth": "1992-01-13",
+        "account_balance": 1300.0,
+        "created_at": "2023-01-13T00:00:00"
+    },
+    {
+        "customer_id": "C014",
+        "first_name": "Nina",
+        "last_name": "N.",
+        "email": "n14@example.com",
+        "phone": "555-0014",
+        "address": "14 Ave",
+        "date_of_birth": "1993-02-14",
+        "account_balance": 1400.0,
+        "created_at": "2023-01-14T00:00:00"
+    },
+    {
+        "customer_id": "C015",
+        "first_name": "Oscar",
+        "last_name": "O.",
+        "email": "o15@example.com",
+        "phone": "555-0015",
+        "address": "15 Ave",
+        "date_of_birth": "1994-03-15",
+        "account_balance": 1500.0,
+        "created_at": "2023-01-15T00:00:00"
+    },
+    {
+        "customer_id": "C016",
+        "first_name": "Paul",
+        "last_name": "P.",
+        "email": "p16@example.com",
+        "phone": "555-0016",
+        "address": "16 Ave",
+        "date_of_birth": "1995-04-16",
+        "account_balance": 1600.0,
+        "created_at": "2023-01-16T00:00:00"
+    },
+    {
+        "customer_id": "C017",
+        "first_name": "Quinn",
+        "last_name": "Q.",
+        "email": "q17@example.com",
+        "phone": "555-0017",
+        "address": "17 Ave",
+        "date_of_birth": "1996-05-17",
+        "account_balance": 1700.0,
+        "created_at": "2023-01-17T00:00:00"
+    },
+    {
+        "customer_id": "C018",
+        "first_name": "Rose",
+        "last_name": "R.",
+        "email": "r18@example.com",
+        "phone": "555-0018",
+        "address": "18 Ave",
+        "date_of_birth": "1997-06-18",
+        "account_balance": 1800.0,
+        "created_at": "2023-01-18T00:00:00"
+    },
+    {
+        "customer_id": "C019",
+        "first_name": "Sam",
+        "last_name": "S.",
+        "email": "s19@example.com",
+        "phone": "555-0019",
+        "address": "19 Ave",
+        "date_of_birth": "1998-07-19",
+        "account_balance": 1900.0,
+        "created_at": "2023-01-19T00:00:00"
+    },
+    {
+        "customer_id": "C020",
+        "first_name": "Tina",
+        "last_name": "T.",
+        "email": "t20@example.com",
+        "phone": "555-0020",
+        "address": "20 Ave",
+        "date_of_birth": "1999-08-20",
+        "account_balance": 2000.0,
+        "created_at": "2023-01-20T00:00:00"
+    }
+]

@@ -1,0 +1,6 @@
+FastAPI==0.104.0
+uvicorn==0.23.2
+SQLAlchemy==2.0.22
+psycopg2-binary==2.9.9
+dlt
+requests==2.31.0
